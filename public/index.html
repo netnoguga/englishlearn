@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>English Pro App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+    <h1>🔥 English Pro</h1>
+
+    <div class="stats">
+        <p>XP: <span id="xp">0</span></p>
+        <p>Level: <span id="level">1</span></p>
+        <p>🔥 Streak: <span id="streak">0</span></p>
+        <p>❤️ <span id="hearts">3</span></p>
+        <p>🏆 Best: <span id="best">0</span></p>
+    </div>
+
+    <div class="topics">
+        <button onclick="changeTopic('greetings')">Chào hỏi</button>
+        <button onclick="changeTopic('food')">Đồ ăn</button>
+        <button onclick="changeTopic('objects')">Đồ vật</button>
+        <button onclick="changeTopic('fruits')">Hoa quả</button>
+        <button onclick="changeTopic('mixed')">🔥 Mixed</button>
+        <button onclick="startExamMode()">🎯 Exam</button>
+    </div>
+
+    <p>⏱ Time: <span id="timer">5</span>s</p>
+
+    <div class="card">
+        <p id="question"></p>
+        <button onclick="speak()">🔊</button>
+    </div>
+
+    <div id="answers" class="answers"></div>
+
+    <button onclick="nextQuestion()">Next</button>
+</div>
+
+<!-- GAME OVER -->
+<div id="gameOverScreen" class="game-over hidden">
+    <h2>💀 Game Over</h2>
+    <p>XP: <span id="finalXP"></span></p>
+    <p>🏆 High Score: <span id="highScore"></span></p>
+    <button onclick="restartGame()">🎮 Play Again</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
